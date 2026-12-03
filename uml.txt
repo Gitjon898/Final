@@ -1,0 +1,54 @@
+
+classDiagram
+    Main ..> BlackjackGame : starts
+
+    BlackjackGame --> Player
+    BlackjackGame --> Dealer
+    BlackjackGame --> Deck
+
+    Dealer --|> Player
+
+    Player *-- Hand
+    Hand o-- Card
+    Deck o-- Card
+
+    class Main {
+        +main()
+    }
+
+    class BlackjackGame {
+        -player
+        -dealer
+        +start()
+    }
+
+    class Card {
+        -rank
+        -suit
+        +getValue()
+    }
+
+    class Deck {
+        -cards
+        +shuffle()
+        +dealCard()
+    }
+
+    class Hand {
+        -cards
+        +addCard()
+        +calculateValue()
+        +clear()
+    }
+
+    class Player {
+        -hand
+        -points
+        +getHand()
+        +addPoint()
+    }
+
+    class Dealer {
+        +shouldHit()
+    }
+

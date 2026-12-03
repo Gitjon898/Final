@@ -1,0 +1,53 @@
+Start the game.
+
+
+
+Create and shuffle a deck of cards.
+
+
+
+Deal two cards to the player and dealer.
+
+
+
+Display the player's cards.
+
+
+
+Ask the player to Hit or Stand.
+
+
+
+If the player hits, deal another card.
+
+
+
+If the player goes over 21, the dealer wins.
+
+
+
+If the player stands, the dealer takes their turn.
+
+
+
+The dealer draws cards until reaching 17 or higher.
+
+
+
+Compare the player's and dealer's card values.
+
+
+
+Determine the winner.
+
+
+
+Update the player's score.
+
+
+
+Ask if the player wants to play again.
+
+
+
+If yes, start a new round. Otherwise, end the game.

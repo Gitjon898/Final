@@ -1,0 +1,38 @@
+# Blackjack Card Game – Project Proposal
+
+## Project Description
+
+For my final project, I plan to create a Blackjack card game using Java. The game will allow a player to play against a computer-controlled dealer. The goal is to get as close to 21 as possible without going over.
+
+The game will use a standard 52-card deck and run through a console menu.
+
+## Features
+
+- Create and shuffle a deck of cards.
+- Deal two cards to the player and dealer.
+- Allow the player to hit or stand.
+- Have the dealer automatically draw cards until reaching 17.
+- Calculate card values, including Aces counting as 1 or 11.
+- Determine the winner of each round.
+- Keep track of the player's wins.
+- Allow the player to play multiple rounds.
+
+## Classes
+
+The program will use seven Java classes:
+
+- **Main:** Starts the game.
+- **Card:** Represents a playing card.
+- **Deck:** Creates, shuffles, and deals cards.
+- **Hand:** Stores cards and calculates their values.
+- **Player:** Manages the player's hand and points.
+- **Dealer:** Controls the computer dealer.
+- **BlackjackGame:** Runs the game and handles gameplay.
+
+## Programming Concepts
+
+This project will use object-oriented programming concepts such as classes, objects, encapsulation, and inheritance. It will also use ArrayLists, loops, conditional statements, and methods.
+
+## Expected Outcome
+
+The finished project will be a playable Blackjack game where the user can compete against the computer dealer, track wins, and play multiple rounds.
